@@ -1,7 +1,2 @@
 # University Course
-Course: Linux
-
-Course: Web Engineering
-
-
-# Main Course
+Main and Feature merged!
